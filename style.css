@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#16291d;font:17px/1.8 "Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+.in{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:#2c7a4b;color:#fff;padding:44px 0 36px}
+header img{width:120px;border-radius:27px;display:block}
+h1,h2,h3{font-weight:700;line-height:1.4}
+h1{font-size:clamp(36px,10vw,56px);line-height:1.2;margin:22px 0 8px}
+header p{font-weight:700;margin:0;text-wrap:balance}
+h2{font-size:26px;margin:52px 0 14px}
+h3{font-size:19px;margin:24px 0 4px}
+p{margin:0 0 14px}
+.zone{padding:12px 0;border-top:3px solid #2c7a4b}
+.zone h3{margin:0 0 4px;display:flex;justify-content:space-between}.zone p{margin:0;font-size:16px}
+a{color:#9d1a2d}ul{padding-left:1.3em}li{margin-bottom:8px}
+summary{font-weight:700;padding:12px 0;cursor:pointer}details li{font-size:15px}
+.more{margin:44px 0 70px}
